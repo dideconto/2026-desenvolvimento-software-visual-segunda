@@ -1,0 +1,32 @@
+@baseUrl = http://localhost:5152
+@livroId = 2
+
+### Verifica se a API está no ar
+GET {{baseUrl}}/
+
+### Lista os livros cadastrados
+GET {{baseUrl}}/api/livro/listar
+
+### Busca um livro pelo ID
+GET {{baseUrl}}/api/livro/buscar/{{livroId}}
+
+### Cadastra um livro
+POST {{baseUrl}}/api/livro/cadastrar
+Content-Type: application/json
+
+{
+  "nome": "Senhor dos Anéis",
+  "autor": "J. R. R. Tolkien"
+}
+
+### Altera o nome e o autor do livro pelo ID
+PUT {{baseUrl}}/api/livro/alterar/{{livroId}}
+Content-Type: application/json
+
+{
+  "nome": "O Hobbit (edição revisada)",
+  "autor": "J. R. R. Tolkien"
+}
+
+### Exclui um livro pelo ID
+DELETE {{baseUrl}}/api/livro/deletar/{{livroId}}

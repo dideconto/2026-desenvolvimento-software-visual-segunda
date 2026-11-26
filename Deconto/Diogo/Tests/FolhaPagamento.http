@@ -1,13 +1,13 @@
 ### Raiz da API
-GET http://localhost:5195/
+GET http://localhost:5028/
 
 ### Cadastrar folha
-POST http://localhost:5195/api/folha/cadastrar
+POST http://localhost:5028/api/folha/cadastrar
 Content-Type: application/json
 
 {
   "nome": "Ana Souza",
-  "cpf": "123.456.789-00",
+  "cpf": "123.456.789-01",
   "mes": 10,
   "ano": 2025,
   "horasTrabalhadas": 160,
@@ -15,13 +15,13 @@ Content-Type: application/json
 }
 
 ### Listar folhas
-GET http://localhost:5195/api/folha/listar
+GET http://localhost:5028/api/folha/listar
 
 ### Buscar folha por CPF, mês e ano
-GET http://localhost:5195/api/folha/buscar/123.456.789-00/10/2025
+GET http://localhost:5028/api/folha/buscar/123.456.789-00/10/2025
 
 ### Total líquido de todas as folhas
-GET http://localhost:5195/api/folha/total-liquido
+GET http://localhost:5028/api/folha/total-liquido
 
 ### Remover folha por CPF, mês e ano
-DELETE http://localhost:5195/api/folha/remover/123.456.789-00/10/2025
+DELETE http://localhost:5028/api/folha/remover/123.456.789-00/10/2025
